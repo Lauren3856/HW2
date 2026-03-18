@@ -1,0 +1,68 @@
+/* GENERAL PAGE STYLE */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 1.5vw;
+}
+
+/* HEADER */
+header {
+    width: 100vw;
+    height: 10vw;
+    background-color: lightblue;
+    text-align: center;
+    position: relative;
+    padding-top: 2vw;
+}
+
+/* LOGO STYLE */
+.logo {
+    position: fixed;
+    top: 1vw;
+    left: 1vw;
+    width: 6vw;
+    height: auto;
+}
+
+/* NAVIGATION */
+nav {
+    width: 100vw;
+    background-color: beige;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 1vw;
+    gap: 3vw;
+    margin: 0;
+}
+
+/* MAIN SECTION */
+main {
+    width: 100vw;
+    padding: 2vw;
+    color: cadetblue;
+    box-sizing: border-box;
+}
+
+/* FLEXBOX CONTAINER */
+.flex-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 2vw;
+    flex-wrap: wrap;
+}
+
+/* FLEX ITEMS */
+.item {
+    width: 20vw;
+    text-align: center;
+}
+
+.item img {
+    width: 98%;
+    height: auto;
+}
